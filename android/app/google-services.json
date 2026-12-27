@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "789870997606",
+    "project_id": "mis-lab3-648ac",
+    "storage_bucket": "mis-lab3-648ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789870997606:android:ad3a109993d69376153da7",
+        "android_client_info": {
+          "package_name": "com.example.lab3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbjHQtoIxdWxP5aYpFj3Kdg70AjSMvuaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
